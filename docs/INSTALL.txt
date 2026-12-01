@@ -1,0 +1,60 @@
+First Sans
+==========
+
+Thank you for downloading First Sans. This package contains:
+
+  FirstSans-Regular.otf   the font file
+  LICENSE.txt             SIL Open Font License 1.1 (please keep it with the font)
+  INSTALL.txt             this file
+
+First Sans is a free, open-source revival of Caslon Egyptian (1816), the first
+commercially available sans serif typeface. It is licensed under the SIL Open
+Font License, Version 1.1 and is free to use, study, modify and redistribute.
+
+
+INSTALLING
+----------
+
+macOS
+  Double-click FirstSans-Regular.otf, then choose "Install Font" in the
+  Font Book window that opens. To install it for all users, use
+  File > Add Fonts in Font Book and authenticate.
+
+Windows
+  Right-click FirstSans-Regular.otf and choose "Install" (current user) or
+  "Install for all users". Alternatively, drag the file into
+  Settings > Personalization > Fonts.
+
+Linux
+  Copy FirstSans-Regular.otf into ~/.local/share/fonts/ (or
+  /usr/share/fonts/otf/ system-wide) and run:  fc-cache -f -v
+
+
+WHAT YOU CAN DO
+---------------
+
+  - Use First Sans in any project, commercial or otherwise, for free.
+  - Bundle it with an app, a website, a book, or a product.
+  - Modify it, extend it, and redistribute your version.
+  - Sell software or products that include it.
+
+The two conditions that matter in practice:
+
+  - The font files themselves may not be sold on their own.
+  - Modifications must be released under the SIL Open Font License as well,
+    and must not use the Reserved Font Name "First Sans". If you change the
+    font, please give your version a different name.
+
+First Sans ships with two alternate letters, an alternate G and T. They are
+exposed through the OpenType 'aalt' feature, so look for them in your design
+application's glyph panel rather than the feature menu.
+
+
+LINKS
+-----
+
+  Specimen and story   https://firstsans.bensterne.com/
+  Source and updates   https://github.com/bensterne/first-sans
+  License FAQ          https://openfontlicense.org
+
+Copyright (c) 2024-2026 Ben Sterne, with Reserved Font Name "First Sans".
