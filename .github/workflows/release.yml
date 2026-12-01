@@ -1,0 +1,54 @@
+name: Release
+
+on:
+  push:
+    tags:
+      - "v*"
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check tag matches VERSION
+        run: |
+          version="$(tr -d '[:space:]' < VERSION)"
+          if [ "v$version" != "${GITHUB_REF_NAME}" ]; then
+            echo "::error::Tag ${GITHUB_REF_NAME} does not match VERSION (v$version)."
+            exit 1
+          fi
+          echo "version=$version" >> "$GITHUB_ENV"
+
+      - name: Build distribution zip
+        run: ./scripts/build-dist.sh "$version"
+
+      - name: Add stable and checksum assets
+        run: |
+          cp "dist/FirstSans-${version}.zip" "dist/FirstSans.zip"
+          cd dist && sha256sum *.zip > checksums.txt && cat checksums.txt
+
+      - name: Publish release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh release create "${GITHUB_REF_NAME}" \
+            "dist/FirstSans-${version}.zip" \
+            "dist/FirstSans.zip" \
+            "dist/checksums.txt" \
+            --title "First Sans ${version}" \
+            --notes "$(cat <<EOF
+          First Sans ${version}, released under the SIL Open Font License 1.1.
+
+          Download \`FirstSans-${version}.zip\` for the font, the license and install
+          notes. \`FirstSans.zip\` is a copy of the same archive under a name that
+          always points at the latest release.
+
+          See [FONTLOG.txt](https://github.com/${GITHUB_REPOSITORY}/blob/${GITHUB_REF_NAME}/FONTLOG.txt)
+          for what changed.
+          EOF
+          )" \
+            --verify-tag
