@@ -92,8 +92,10 @@ FONTLOG.txt                      version history
 ```
 
 The output is `dist/FirstSans-<version>.zip` containing the OTF, `LICENSE.txt`
-and `INSTALL.txt`. The archive is reproducible: timestamps and permissions are
-fixed, so the same input always produces the same SHA-256.
+and `INSTALL.txt`. Timestamps and permissions are normalised, so repeated builds
+from the same checkout are stable; the exact bytes can differ slightly between
+`zip` implementations, so compare against the `checksums.txt` published with
+each release.
 
 ### Releasing
 
