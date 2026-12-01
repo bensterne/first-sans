@@ -1,0 +1,44 @@
+FONTLOG for First Sans
+======================
+
+This file provides detailed information on the First Sans Font Software.
+This information should be distributed along with the First Sans fonts and any
+derivative works.
+
+Basic Font Information
+----------------------
+
+First Sans is a revival of Caslon Egyptian (1816), the first commercially
+available sans serif typeface, cut by William Caslon IV. The revival follows the
+original letterforms closely, with opinionated updates to letters such as G, K, V
+and Z and to the punctuation.
+
+  Family:        First Sans
+  Styles:        Regular
+  Glyphs:        117
+  Format:        OpenType (CFF), .otf
+  Language:      Latin, Western European
+  Designer:      Ben Sterne
+  Site:          https://firstsans.bensterne.com/
+  Repository:    https://github.com/bensterne/first-sans
+  License:       SIL Open Font License, Version 1.1
+
+ChangeLog
+---------
+
+2026-12-01 (v1.009) First Sans Regular
+- First open-source release, under the SIL Open Font License 1.1 with the
+  Reserved Font Name "First Sans".
+- No outline or metric changes: this release is the previously distributed
+  1.009 drawing.
+- Added copyright, designer and vendor information to the name table, together
+  with the full OFL text and license URL.
+- Replaced the Fontself placeholder vendor ID "XXXX" with "BNST".
+- Added the distribution build script, license file and install notes.
+
+Acknowledgements
+----------------
+
+If you make a noticeable improvement or addition to First Sans and wish to be
+acknowledged for it, add your name and a description of the change here when you
+publish your version.
