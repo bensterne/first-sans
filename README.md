@@ -63,10 +63,9 @@ covered by the license.
 
 ## Contributing
 
-Bug reports, glyph corrections, kerning fixes and additions are welcome. Because
-the typeface is drawn in Illustrator and compiled with Fontself, there is no
-`.glyphs` or `.ufo` source in this repository yet; open an issue with the details
-and, if you can, a corrected OTF that follows the naming rules below.
+Bug reports, glyph corrections, kerning fixes and additions are welcome. Open an
+issue with the details, or send a corrected OTF that follows the naming rules
+below.
 
 If you publish a derivative, give it a name of its own and keep the original
 copyright notice and the full OFL text with the files. That is all the license
